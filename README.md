@@ -17,3 +17,8 @@ gh pr create --fill           # 发起 Pull Request
 gh pr checks                  # 查看 CI 状态
 gh pr merge --squash          # 合并
 ```
+
+## 分支与 PR 练习
+
+- 2026-12-19：在 `feature/hello` 分支上添加了本段内容，并通过 Pull Request 合并进 `main`。
+- 这一步走完了完整的协作流程：建分支 → 修改 → 提交 → 推送 → 发起 PR → 合并。
